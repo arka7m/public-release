@@ -1,7 +1,1 @@
-{
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://raw.githubusercontent.com/arka7m/public-release/main/SalesBill-1.2.apk",
-  "sha256": "1e40c5f05583805c6470e0c341c8d152b9fc76f88ff48fafb16081df03008e80",
-  "notes": "SalesBill 1.2: discounts, update check on start, add product from New order, financial-year archive and CSV save/open"
-}
+{"versionCode":4,"versionName":"1.3","apkUrl":"https://raw.githubusercontent.com/arka7m/public-release/main/SalesBill-1.3.apk","sha256":"399835ad2ac9ab96531ed54618b8b2e0ec5bc8421aaea223a25a0d99f8fb57d5","notes":"SalesBill 1.3: license renewal with the server, reinstall protection, update from this repo"}
